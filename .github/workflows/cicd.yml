@@ -6,7 +6,7 @@ on:
       - main
     paths:
       - '**.html'
-      - '.github/workflows/cicd.yml'
+      
 
 permissions:
   contents: read
